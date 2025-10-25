@@ -1,0 +1,54 @@
+{
+  "expenses": [
+    {
+      "id": "1",
+      "title": "Groceries",
+      "amount": 1200,
+      "category": "Food",
+      "date": "2025-10-01"
+    },
+    {
+      "id": "2",
+      "title": "Bus Ticket",
+      "amount": 40,
+      "category": "Travel",
+      "date": "2025-10-10"
+    },
+    {
+      "id": "58d3",
+      "title": "dfxgfg",
+      "amount": "652",
+      "category": "wlljw"
+    },
+    {
+      "id": "709f",
+      "title": "1",
+      "amount": "q",
+      "category": "q"
+    },
+    {
+      "id": "8e75",
+      "title": "qq",
+      "amount": "45",
+      "category": "wlljw"
+    },
+    {
+      "id": "199a",
+      "title": "food",
+      "amount": "45",
+      "category": "personal"
+    },
+    {
+      "id": "4c8a",
+      "title": "qwerty",
+      "amount": "1234",
+      "category": "qwerty"
+    },
+    {
+      "id": "c0ee",
+      "title": "1",
+      "amount": "1",
+      "category": "1"
+    }
+  ]
+}
